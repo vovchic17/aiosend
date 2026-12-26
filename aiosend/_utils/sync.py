@@ -23,13 +23,15 @@ def async_to_sync(obj: object, name: str) -> None:
     ) -> object:
         coro: Coroutine = method(*args, **kwargs)
         try:
-            loop = asyncio.get_running_loop()
+            asyncio.get_running_loop()
         except RuntimeError:
-            loop = asyncio.new_event_loop()
-            asyncio.set_event_loop(loop)
-        if loop.is_running():
-            return coro
-        return loop.run_until_complete(coro)
+            if sys.platform == "win32" and sys.version_info >= (3, 12):
+                return asyncio.run(
+                    coro,
+                    loop_factory=asyncio.SelectorEventLoop,
+                )
+            return asyncio.run(coro)
+        return coro
 
     setattr(obj, name, sync_wrapper)
 
@@ -43,9 +45,6 @@ def syncify(obj: object) -> None:
             ):
                 async_to_sync(obj, name)
 
-
-if sys.platform == "win32":
-    asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 
 for base in (*CryptoPay.__bases__, *CryptoPayObject.__subclasses__()):
     syncify(base)
