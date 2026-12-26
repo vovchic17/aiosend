@@ -41,6 +41,7 @@ from aiosend.types import (
     Currency,
     ExchangeRate,
     Invoice,
+    Swap,
     Transfer,
     _CryptoPayType,
 )
@@ -119,6 +120,7 @@ class CryptoPay:
         fiat: Fiat | LiteralFiat | _str | None = None,
         accepted_assets: _list[Asset | LiteralAsset | _str] | None = None,
         swap_to: Asset | LiteralAsset | _str | None = None,
+        swap_excluded_assets: _list[Asset | LiteralAsset | _str] | None = None,
         description: _str | None = None,
         hidden_message: _str | None = None,
         paid_btn_name: PaidBtnName | LiteralPaidBtnName | _str | None = None,
@@ -143,6 +145,13 @@ class CryptoPay:
         self,
         check_id: int,
     ) -> bool: ...
+    def swap(
+        self,
+        source_asset: Asset | LiteralAsset | _str,
+        target_asset: Asset | LiteralAsset | _str,
+        amount: _float,
+        spend_id: _str | None = None,
+    ) -> Swap: ...
     def transfer(
         self,
         user_id: int,

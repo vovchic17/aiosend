@@ -30,10 +30,10 @@ msgstr "Введення"
 #: ../../index.rst:8
 msgid ""
 "**aiosend** is a synchronous & asynchronous `Crypto Pay API "
-"<https://help.send.tg/en/articles/10279948-crypto-pay-api>`_ client."
+"<https://cr.bot/api/en/crypto-pay>`_ client."
 msgstr ""
 "**aiosend** це синхронний і асинхронний `Crypto Pay API "
-"<https://help.send.tg/en/articles/10279948-crypto-pay-api>`_ клієнт."
+"<https://cr.bot/api/en/crypto-pay>`_ клієнт."
 
 #: ../../index.rst:11
 msgid ""
@@ -87,7 +87,7 @@ msgstr ""
 
 #: ../../index.rst:25
 msgid "provides :doc:`dependency injection <client/di>`"
-msgstr "надає :doc:`впровадження залежностей`"
+msgstr "надає :doc:`Введення залежностей <client/di>`"
 
 #: ../../index.rst:26
 msgid "provides :doc:`additional tool methods <client/tools>`"

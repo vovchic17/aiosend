@@ -11,6 +11,7 @@ from .get_invoices import GetInvoices
 from .get_me import GetMe
 from .get_stats import GetStats
 from .get_transfers import GetTransfers
+from .swap import Swap
 from .transfer import Transfer
 
 
@@ -27,6 +28,7 @@ class Methods(
     GetMe,
     GetStats,
     GetTransfers,
+    Swap,
     Transfer,
 ):
     pass
@@ -46,5 +48,6 @@ __all__ = (
     "GetMe",
     "GetStats",
     "GetTransfers",
+    "Swap",
     "Transfer",
 )

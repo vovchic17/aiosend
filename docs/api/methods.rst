@@ -4,7 +4,7 @@
 Methods
 =======
 
-`Crypto Pay API <https://help.send.tg/en/articles/10279948-crypto-pay-api>`_ methods implementation.
+`Crypto Pay API <https://cr.bot/api/en/crypto-pay>`_ methods implementation.
 
 .. automethod:: aiosend.CryptoPay.get_me
 .. automethod:: aiosend.CryptoPay.create_invoice
@@ -20,6 +20,8 @@ Methods
 
     🏝 Crypto Pay -> My Apps -> <Your App> -> Security -> Transfers -> Enable.
 .. automethod:: aiosend.CryptoPay.transfer
+
+.. automethod:: aiosend.CryptoPay.swap
 .. automethod:: aiosend.CryptoPay.get_invoices
 .. automethod:: aiosend.CryptoPay.get_checks
 .. automethod:: aiosend.CryptoPay.get_transfers

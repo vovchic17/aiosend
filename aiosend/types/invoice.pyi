@@ -37,6 +37,7 @@ class Invoice(CryptoPayObject):
     description: str | None
     status: InvoiceStatus | str | None
     swap_to: Asset | str | None
+    swap_excluded_assets: list[Asset | str] | None
     is_swapped: bool | None
     swapped_uid: str | None
     swapped_to: Asset | None

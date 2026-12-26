@@ -25,11 +25,10 @@ msgstr "Типи"
 
 #: ../../api/types.rst:5
 msgid ""
-"`Crypto Pay API <https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api>`_ types implementation."
+"`Crypto Pay API <https://cr.bot/api/en/crypto-pay>`_ types implementation."
 msgstr ""
 "Реалізація типів `Crypto Pay API "
-"<https://help.send.tg/en/articles/10279948-crypto-pay-api>`_."
+"<https://cr.bot/api/en/crypto-pay>`_."
 
 #: aiosend.types.app.App:1 of
 msgid "App object."
@@ -57,11 +56,9 @@ msgstr "Об'єкт AppStats."
 
 #: aiosend.types.app_stats.AppStats:3 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_9446aa26c6"
+"Source: https://cr.bot/api/en/crypto-pay/types#appstats"
 msgstr ""
-"Джерело: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_9446aa26c6"
+"Джерело: https://cr.bot/api/en/crypto-pay/types#appstats"
 
 #: ../../docstring aiosend.types.AppStats.conversion:1 of
 msgid "Conversion of all created invoices."
@@ -99,11 +96,9 @@ msgstr "Об'єкт Balance."
 
 #: aiosend.types.balance.Balance:3 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_0593a935bb"
+"Source: https://cr.bot/api/en/crypto-pay/types#balance"
 msgstr ""
-"Джерело: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_0593a935bb"
+"Джерело: https://cr.bot/api/en/crypto-pay/types#balance"
 
 #: ../../docstring aiosend.types.Balance.available:1 of
 msgid "Total available amount in float."
@@ -130,11 +125,9 @@ msgstr "Об'єкт Check."
 
 #: aiosend.types.check.Check:3 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_2adb5a31b0"
+"Source: https://cr.bot/api/en/crypto-pay/types#check"
 msgstr ""
-"Джерело: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_2adb5a31b0"
+"Джерело: https://cr.bot/api/en/crypto-pay/types#check"
 
 #: ../../docstring aiosend.types.Check.activated_at:1 of
 msgid "Date the check was activated in ISO 8601 format."
@@ -214,11 +207,9 @@ msgstr "Об'єкт ExchangeRate."
 
 #: aiosend.types.exchange_rate.ExchangeRate:3 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_532277de9c"
+"Source: https://cr.bot/api/en/crypto-pay/types#exchangerate"
 msgstr ""
-"Джерело: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_532277de9c"
+"Джерело: https://cr.bot/api/en/crypto-pay/types#exchangerate"
 
 #: ../../docstring aiosend.types.ExchangeRate.is_crypto:1 of
 msgid "True, if the source is the cryptocurrency."
@@ -261,11 +252,9 @@ msgstr "Об'єкт Invoice."
 #: aiosend.types.invoice.Invoice:3 of
 #, fuzzy
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_bea6645543"
+"Source: https://cr.bot/api/en/crypto-pay/types#invoice"
 msgstr ""
-"Джерело: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_bea6645543"
+"Джерело: https://cr.bot/api/en/crypto-pay/types#invoice"
 
 #: ../../docstring aiosend.types.Invoice.accepted_assets:1 of
 msgid ""
@@ -556,11 +545,9 @@ msgstr "Об'єкт Transfer."
 
 #: aiosend.types.transfer.Transfer:3 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_771b6213d1"
+"Source: https://cr.bot/api/en/crypto-pay/types#transfer"
 msgstr ""
-"Джерело: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_771b6213d1"
+"Джерело: https://cr.bot/api/en/crypto-pay/types#transfer"
 
 #: ../../docstring aiosend.types.Transfer.amount:1 of
 msgid "Amount of the transfer in float."
@@ -596,11 +583,9 @@ msgstr "Об'єкт Update."
 
 #: aiosend.types.update.Update:3 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_20aded801d"
+"Source: https://cr.bot/api/en/crypto-pay/webhooks#webhook-updates"
 msgstr ""
-"Джерело: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_20aded801d"
+"Джерело: https://cr.bot/api/en/crypto-pay/webhooks#webhook-updates"
 
 #: ../../docstring aiosend.types.Update.payload:1 of
 msgid "Payload contains the class Invoice."
@@ -615,9 +600,53 @@ msgid "Non-unique update ID."
 msgstr "Неунікальний ID оновлення."
 
 #: ../../docstring aiosend.types.Update.update_type:1 of
-msgid "`invoice_paid` - the update sent when the invoice is paid."
-msgstr "`invoice_paid` — оновлення, яке надсилається після оплати рахунку."
+msgid "Webhook update type. The only supported type is ``invoice_paid``, sent when an invoice is paid."
+msgstr "Тип оновлення вебхука. Єдиний підтримуваний тип — ``invoice_paid``. Бот надсилає це оновлення після оплати рахунку."
 
-#: ../../docstring aiosend.types.Update.update_type:3 of
-msgid "Webhook update type. Supported update types"
-msgstr "Тип webhook-оновлення. Підтримувані типи оновлень"
+#: ../../../docstring of aiosend.types.Invoice.swap_excluded_assets:1
+msgid "*Optional*. Assets credited without conversion when ``swap_to`` is set."
+msgstr "*Необов’язково*. Активи, які зараховуються без обміну, якщо задано ``swap_to``."
+
+#: ../../../aiosend/types/__init__.py:docstring of aiosend.types.swap.Swap:1
+msgid "Swap object."
+msgstr "Об’єкт обміну."
+
+#: ../../../aiosend/types/__init__.py:docstring of aiosend.types.swap.Swap:3
+msgid "Source: https://cr.bot/api/en/crypto-pay/types#swap"
+msgstr "Джерело: https://cr.bot/api/en/crypto-pay/types#swap"
+
+#: ../../../docstring of aiosend.types.Swap.completed_at:1
+msgid "Date and time the swap was completed."
+msgstr "Дата й час завершення обміну."
+
+#: ../../../docstring of aiosend.types.Swap.rate:1
+msgid "Units of the target asset per unit of the source asset, including the fee."
+msgstr "Кількість одиниць цільового активу за одиницю вихідного з урахуванням комісії."
+
+#: ../../../docstring of aiosend.types.Swap.source_amount:1
+msgid "Amount debited after rounding to the trading pair's precision."
+msgstr "Списана сума після округлення до точності торгової пари."
+
+#: ../../../docstring of aiosend.types.Swap.source_asset:1
+msgid "Asset debited from the app's balance. Supported assets: USDT, TON, BTC, ETH, LTC, BNB, TRX, SOL, DOGE, XAUT."
+msgstr "Актив, списаний з балансу застосунку. Підтримувані активи: USDT, TON, BTC, ETH, LTC, BNB, TRX, SOL, DOGE, XAUT."
+
+#: ../../../docstring of aiosend.types.Swap.spend_id:1
+msgid "Unique ID supplied with the request."
+msgstr "Унікальний ідентифікатор із запиту."
+
+#: ../../../docstring of aiosend.types.Swap.status:1
+msgid "Status of the swap."
+msgstr "Статус обміну."
+
+#: ../../../docstring of aiosend.types.Swap.swap_id:1
+msgid "Unique ID of the swap."
+msgstr "Унікальний ідентифікатор обміну."
+
+#: ../../../docstring of aiosend.types.Swap.target_amount:1
+msgid "Amount credited to the app's balance."
+msgstr "Сума, зарахована на баланс застосунку."
+
+#: ../../../docstring of aiosend.types.Swap.target_asset:1
+msgid "Asset credited to the app's balance. Supported assets: USDT, TON, BTC, ETH, LTC, BNB, TRX, SOL, DOGE, XAUT."
+msgstr "Актив, зарахований на баланс застосунку. Підтримувані активи: USDT, TON, BTC, ETH, LTC, BNB, TRX, SOL, DOGE, XAUT."

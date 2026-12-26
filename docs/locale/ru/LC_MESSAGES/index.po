@@ -30,10 +30,10 @@ msgstr "Введение"
 #: ../../index.rst:8
 msgid ""
 "**aiosend** is a synchronous & asynchronous `Crypto Pay API "
-"<https://help.send.tg/en/articles/10279948-crypto-pay-api>`_ client."
+"<https://cr.bot/api/en/crypto-pay>`_ client."
 msgstr ""
 "**aiosend** — это синхронный и асинхронный `Crypto Pay API "
-"<https://help.send.tg/en/articles/10279948-crypto-pay-api>`_ клиент."
+"<https://cr.bot/api/en/crypto-pay>`_ клиент."
 
 #: ../../index.rst:11
 msgid ""

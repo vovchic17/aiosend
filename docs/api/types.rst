@@ -2,7 +2,7 @@
 Types
 =====
 
-`Crypto Pay API <https://help.send.tg/en/articles/10279948-crypto-pay-api>`_ types implementation.
+`Crypto Pay API <https://cr.bot/api/en/crypto-pay>`_ types implementation.
 
 .. automodule:: aiosend.types
     :members:

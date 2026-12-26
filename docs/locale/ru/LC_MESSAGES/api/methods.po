@@ -25,11 +25,10 @@ msgstr "Методы"
 
 #: ../../api/methods.rst:7
 msgid ""
-"`Crypto Pay API <https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api>`_ methods implementation."
+"`Crypto Pay API <https://cr.bot/api/en/crypto-pay>`_ methods implementation."
 msgstr ""
 "Реализация методов `Crypto Pay API "
-"<https://help.send.tg/en/articles/10279948-crypto-pay-api>`_."
+"<https://cr.bot/api/en/crypto-pay>`_."
 
 #: aiosend._methods.get_me.GetMe.get_me:1 of
 msgid "getMe method."
@@ -46,11 +45,9 @@ msgstr ""
 
 #: aiosend._methods.get_me.GetMe.get_me:7 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_f4a0fd9ca0"
+"Source: https://cr.bot/api/en/crypto-pay/get-me"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_f4a0fd9ca0"
+"Источник: https://cr.bot/api/en/crypto-pay/get-me"
 
 #: ../../api/methods.rst
 msgid "Return type"
@@ -74,11 +71,9 @@ msgstr ""
 
 #: aiosend._methods.create_invoice.CreateInvoice.create_invoice:6 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_38468af1a6"
+"Source: https://cr.bot/api/en/crypto-pay/create-invoice"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_38468af1a6"
+"Источник: https://cr.bot/api/en/crypto-pay/create-invoice"
 
 #: ../../api/methods.rst
 msgid "Parameters"
@@ -227,11 +222,9 @@ msgstr ""
 
 #: aiosend._methods.delete_invoice.DeleteInvoice.delete_invoice:6 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_da2ea9f39c"
+"Source: https://cr.bot/api/en/crypto-pay/delete-invoice"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_da2ea9f39c"
+"Источник: https://cr.bot/api/en/crypto-pay/delete-invoice"
 
 #: aiosend._methods.delete_invoice.DeleteInvoice.delete_invoice:9 of
 msgid "Invoice ID to be deleted."
@@ -269,11 +262,9 @@ msgstr ""
 
 #: aiosend._methods.create_check.CreateCheck.create_check:6 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_cef427b32c"
+"Source: https://cr.bot/api/en/crypto-pay/create-check"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_cef427b32c"
+"Источник: https://cr.bot/api/en/crypto-pay/create-check"
 
 #: aiosend._methods.create_check.CreateCheck.create_check:9 of
 msgid "Amount of the check in float. For example: `125.50`"
@@ -318,11 +309,9 @@ msgstr ""
 
 #: aiosend._methods.delete_check.DeleteCheck.delete_check:6 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_b27428d56a"
+"Source: https://cr.bot/api/en/crypto-pay/delete-check"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_b27428d56a"
+"Источник: https://cr.bot/api/en/crypto-pay/delete-check"
 
 #: aiosend._methods.delete_check.DeleteCheck.delete_check:9 of
 msgid "Check ID to be deleted."
@@ -358,11 +347,9 @@ msgstr ""
 
 #: aiosend._methods.transfer.Transfer.transfer:7 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_c932ff301f"
+"Source: https://cr.bot/api/en/crypto-pay/transfer"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_c932ff301f"
+"Источник: https://cr.bot/api/en/crypto-pay/transfer"
 
 #: aiosend._methods.transfer.Transfer.transfer:10 of
 msgid ""
@@ -427,11 +414,9 @@ msgstr ""
 
 #: aiosend._methods.get_invoices.GetInvoices.get_invoices:6 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_e4c2ccb208"
+"Source: https://cr.bot/api/en/crypto-pay/get-invoices"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_e4c2ccb208"
+"Источник: https://cr.bot/api/en/crypto-pay/get-invoices"
 
 #: aiosend._methods.get_checks.GetChecks.get_checks:9
 #: aiosend._methods.get_invoices.GetInvoices.get_invoices:9
@@ -507,11 +492,9 @@ msgstr ""
 
 #: aiosend._methods.get_checks.GetChecks.get_checks:6 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_d23dda1828"
+"Source: https://cr.bot/api/en/crypto-pay/get-checks"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_d23dda1828"
+"Источник: https://cr.bot/api/en/crypto-pay/get-checks"
 
 #: aiosend._methods.get_checks.GetChecks.get_checks:11 of
 msgid "*Optional*. List of check IDs separated by comma."
@@ -564,11 +547,9 @@ msgstr ""
 
 #: aiosend._methods.get_transfers.GetTransfers.get_transfers:6 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_a9c71eaebd"
+"Source: https://cr.bot/api/en/crypto-pay/get-transfers"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_a9c71eaebd"
+"Источник: https://cr.bot/api/en/crypto-pay/get-transfers"
 
 #: aiosend._methods.get_transfers.GetTransfers.get_transfers:11 of
 msgid "*Optional*. List of transfer IDs separated by comma."
@@ -617,11 +598,9 @@ msgstr ""
 
 #: aiosend._methods.get_balance.GetBalance.get_balance:7 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_86005049de"
+"Source: https://cr.bot/api/en/crypto-pay/get-balance"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_86005049de"
+"Источник: https://cr.bot/api/en/crypto-pay/get-balance"
 
 #: aiosend._methods.get_balance.GetBalance.get_balance:9 of
 msgid ""
@@ -646,11 +625,9 @@ msgstr ""
 
 #: aiosend._methods.get_exchange_rates.GetExchangeRates.get_exchange_rates:7 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_bc0e2dee1c"
+"Source: https://cr.bot/api/en/crypto-pay/get-exchange-rates"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_bc0e2dee1c"
+"Источник: https://cr.bot/api/en/crypto-pay/get-exchange-rates"
 
 #: aiosend._methods.get_exchange_rates.GetExchangeRates.get_exchange_rates:9 of
 msgid ""
@@ -675,11 +652,9 @@ msgstr ""
 
 #: aiosend._methods.get_currencies.GetCurrencies.get_currencies:7 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_f5cd57dd47"
+"Source: https://cr.bot/api/en/crypto-pay/get-currencies"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_f5cd57dd47"
+"Источник: https://cr.bot/api/en/crypto-pay/get-currencies"
 
 #: aiosend._methods.get_currencies.GetCurrencies.get_currencies:9 of
 msgid ""
@@ -703,11 +678,9 @@ msgstr ""
 
 #: aiosend._methods.get_stats.GetStats.get_stats:6 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_1590f8f4ed"
+"Source: https://cr.bot/api/en/crypto-pay/get-stats"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_1590f8f4ed"
+"Источник: https://cr.bot/api/en/crypto-pay/get-stats"
 
 #: aiosend._methods.get_stats.GetStats.get_stats:9 of
 msgid ""
@@ -728,3 +701,35 @@ msgstr ""
 #: aiosend._methods.get_stats.GetStats.get_stats:12 of
 msgid ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~aiosend.types.app\\_stats.AppStats\\``"
 msgstr ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`\\~aiosend.types.app\\_stats.AppStats\\``"
+
+#: ../../../aiosend/_methods/create_invoice.py:docstring of aiosend._methods.create_invoice.CreateInvoice.create_invoice:21
+msgid "*Optional*. Assets credited without conversion. Requires ``swap_to``."
+msgstr "*Необязательно*. Активы, зачисляемые без обмена. Требуется ``swap_to``."
+
+#: ../../../aiosend/_methods/swap.py:docstring of aiosend._methods.swap.Swap.swap:1
+msgid "swap method."
+msgstr "Метод swap."
+
+#: ../../../aiosend/_methods/swap.py:docstring of aiosend._methods.swap.Swap.swap:3
+msgid "Swap coins on the app's balance in a single request. Unavailable on testnet."
+msgstr "Обменивает активы на балансе приложения за один запрос. Недоступен в тестовой сети."
+
+#: ../../../aiosend/_methods/swap.py:docstring of aiosend._methods.swap.Swap.swap:5
+msgid "Source: https://cr.bot/api/en/crypto-pay/swap"
+msgstr "Источник: https://cr.bot/api/en/crypto-pay/swap"
+
+#: ../../../aiosend/_methods/swap.py:docstring of aiosend._methods.swap.Swap.swap:8
+msgid "Asset to debit. Supported assets: USDT, TON, BTC, ETH, LTC, BNB, TRX, SOL, DOGE, XAUT."
+msgstr "Актив для списания. Поддерживаемые активы: USDT, TON, BTC, ETH, LTC, BNB, TRX, SOL, DOGE, XAUT."
+
+#: ../../../aiosend/_methods/swap.py:docstring of aiosend._methods.swap.Swap.swap:10
+msgid "Asset to receive. Must differ from the source asset. Supported assets: USDT, TON, BTC, ETH, LTC, BNB, TRX, SOL, DOGE, XAUT."
+msgstr "Актив для зачисления. Должен отличаться от списываемого актива. Поддерживаемые активы: USDT, TON, BTC, ETH, LTC, BNB, TRX, SOL, DOGE, XAUT."
+
+#: ../../../aiosend/_methods/swap.py:docstring of aiosend._methods.swap.Swap.swap:12
+msgid "Amount in the source asset, roughly equivalent to 1-50000 USD."
+msgstr "Сумма в исходном активе, примерно от 1 до 50 000 долларов США."
+
+#: ../../../aiosend/_methods/swap.py:docstring of aiosend._methods.swap.Swap.swap:14
+msgid "*Optional*. Unique ID of up to 64 characters. Reuse it when retrying the same swap. Generated automatically if omitted."
+msgstr "*Необязательно*. Уникальный идентификатор длиной до 64 символов. При повторной попытке используйте тот же идентификатор. По умолчанию генерируется автоматически."

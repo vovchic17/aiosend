@@ -18,7 +18,7 @@ class Invoice(CryptoPayObject):
     """
     Invoice object.
 
-    Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_bea6645543
+    Source: https://cr.bot/api/en/crypto-pay/types#invoice
     """
 
     invoice_id: int
@@ -69,6 +69,8 @@ class Invoice(CryptoPayObject):
     """Status of the transfer, can be “active”, “paid” or “expired”."""
     swap_to: Asset | str | None = None
     """*Optional*. The asset that will be attempted to be swapped into after the user makes a payment (the swap is not guaranteed). Supported assets: "USDT", "TON", "TRX", "ETH", "SOL", "BTC", "LTC"."""
+    swap_excluded_assets: list[Asset | str] | None = None
+    """*Optional*. Assets credited without conversion when ``swap_to`` is set."""
     is_swapped: bool | None = None
     """*Optional*. For invoices with the "paid" status, this flag indicates whether the swap was successful (only applicable if `swap_to` is set)."""
     swapped_uid: str | None = None
@@ -120,7 +122,7 @@ class Invoice(CryptoPayObject):
         Use this method to delete invoice created by your app.
         Returns :code:`True` on success.
 
-        Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_da2ea9f39c
+        Source: https://cr.bot/api/en/crypto-pay/delete-invoice
 
         :return: :code:`True` on success.
         """
@@ -132,7 +134,7 @@ class Invoice(CryptoPayObject):
 
         Use this method to update invoice object.
 
-        Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_e4c2ccb208
+        Source: https://cr.bot/api/en/crypto-pay/get-invoices
 
         :return:
         """

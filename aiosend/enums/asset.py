@@ -16,6 +16,7 @@ class Asset(str, Enum):
     USDC = "USDC"
     JET = "JET"
     SEND = "SEND"
+    DOGE = "DOGE"
     XAUT = "XAUT"
 
 
@@ -31,5 +32,6 @@ LiteralAsset = Literal[
     "USDC",
     "JET",
     "SEND",
+    "DOGE",
     "XAUT",
 ]

@@ -7,7 +7,7 @@ class Balance(CryptoPayObject):
     """
     Balance object.
 
-    Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_0593a935bb
+    Source: https://cr.bot/api/en/crypto-pay/types#balance
     """
 
     currency_code: Asset | str
@@ -23,7 +23,7 @@ class Balance(CryptoPayObject):
 
         Use this method to update balance object.
 
-        Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_86005049de
+        Source: https://cr.bot/api/en/crypto-pay/get-balance
 
         :return:
         """

@@ -25,6 +25,7 @@ class CreateInvoice:
         accepted_assets: SerList[Asset] | None
         amount: float
         swap_to: Asset | None
+        swap_excluded_assets: SerList[Asset] | None
         description: str | None
         hidden_message: str | None
         paid_btn_name: str | None
@@ -38,6 +39,9 @@ class CreateInvoice:
         @classmethod
         def values_validate(cls, values: dict) -> dict:
             """Validate model values."""
+            if values.get("swap_excluded_assets") and not values.get("swap_to"):
+                message = "swap_excluded_assets requires swap_to"
+                raise MethodValuesError(message)
             errors = {
                 values["currency_type"] in (None, "crypto")
                 and values["asset"]
@@ -67,6 +71,7 @@ class CreateInvoice:
         fiat: Fiat | None = None,
         accepted_assets: list[Asset] | None = None,
         swap_to: Asset | None = None,
+        swap_excluded_assets: list[Asset] | None = None,
         description: str | None = None,
         hidden_message: str | None = None,
         paid_btn_name: PaidBtnName | None = None,
@@ -82,7 +87,7 @@ class CreateInvoice:
         Use this method to create a new invoice.
         On success, returns an object of the created :class:`aiosend.types.Invoice`.
 
-        Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_38468af1a6
+        Source: https://cr.bot/api/en/crypto-pay/create-invoice
 
         :param amount: Amount of the invoice in float. For example: `125.50`
         :param currency_type: *Optional*. Type of the price, can be “crypto” or “fiat”. Defaults to crypto.
@@ -90,6 +95,7 @@ class CreateInvoice:
         :param fiat: *Optional*. Required if currency_type is “fiat”. Fiat currency code. Supported fiat currencies: “USD”, “EUR”, “RUB”, “BYN”, “UAH”, “GBP”, “CNY”, “KZT”, “UZS”, “GEL”, “TRY”, “AMD”, “THB”, “INR”, “BRL”, “IDR”, “AZN”, “AED”, “PLN” and “ILS".
         :param accepted_assets: *Optional*. List of cryptocurrency alphabetic codes. Assets which can be used to pay the invoice. Available only if currency_type is “fiat”. Supported assets: “USDT”, “TON”, “BTC”, “ETH”, “LTC”, “BNB”, “TRX” and “USDC” (and “JET” for testnet). Defaults to all currencies.
         :param swap_to: *Optional*. The asset that will be attempted to be swapped into after the user makes a payment (the swap is not guaranteed). Supported assets: "USDT", "TON", "TRX", "ETH", "SOL", "BTC", "LTC".
+        :param swap_excluded_assets: *Optional*. Assets credited without conversion. Requires ``swap_to``.
         :param description: *Optional*. Description for the invoice. User will see this description when they pay the invoice. Up to 1024 characters.
         :param hidden_message: *Optional*. Text of the message which will be presented to a user after the invoice is paid. Up to 2048 characters.
         :param paid_btn_name: *Optional*. Label of the button which will be presented to a user after the invoice is paid.

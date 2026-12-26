@@ -7,7 +7,7 @@ class ExchangeRate(CryptoPayObject):
     """
     ExchangeRate object.
 
-    Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_532277de9c
+    Source: https://cr.bot/api/en/crypto-pay/types#exchangerate
     """
 
     is_valid: bool
@@ -29,7 +29,7 @@ class ExchangeRate(CryptoPayObject):
 
         Use this method to update ExchangeRate object.
 
-        Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_bc0e2dee1c
+        Source: https://cr.bot/api/en/crypto-pay/get-exchange-rates
 
         :return:
         """

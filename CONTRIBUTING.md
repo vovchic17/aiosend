@@ -40,7 +40,7 @@ or write to the Telegram group: **[aiosend](htps://t.me/aiosend)**
 
 To contribute to the project, you should:
 
-- Be familiar with **[Crypto Pay API](https://help.send.tg/en/articles/10279948-crypto-pay-api)**
+- Be familiar with **[Crypto Pay API](https://cr.bot/api/en/crypto-pay)**
 and project [aiosend](https://aiosend.rtfd.io)
 - Have knowledge of the **[Python programming language](https://www.python.org/)**
 - Be motivated and willing to help improve the project

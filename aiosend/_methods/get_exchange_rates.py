@@ -25,7 +25,7 @@ class GetExchangeRates:
         Requires no parameters.
         Returns array of :class:`aiosend.types.ExchangeRate`.
 
-        Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_bc0e2dee1c
+        Source: https://cr.bot/api/en/crypto-pay/get-exchange-rates
 
         :return: List of :class:`aiosend.types.ExchangeRate` objects.
         """

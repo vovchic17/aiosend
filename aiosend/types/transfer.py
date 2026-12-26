@@ -10,12 +10,12 @@ class Transfer(CryptoPayObject):
     """
     Transfer object.
 
-    Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_771b6213d1
+    Source: https://cr.bot/api/en/crypto-pay/types#transfer
     """
 
     transfer_id: int
     """Unique ID for this transfer."""
-    spend_id: str | None = None # not returned by API on /transfer
+    spend_id: str | None = None  # not returned by API on /transfer
     """Unique UTF-8 string."""
     user_id: int
     """Telegram user ID the transfer was sent to."""

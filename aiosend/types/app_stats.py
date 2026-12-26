@@ -7,7 +7,7 @@ class AppStats(CryptoPayObject):
     """
     AppStats object.
 
-    Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_9446aa26c6
+    Source: https://cr.bot/api/en/crypto-pay/types#appstats
     """
 
     volume: float

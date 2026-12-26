@@ -23,7 +23,7 @@ class GetBalance:
         Requires no parameters.
         Returns array of :class:`aiosend.types.Balance`.
 
-        Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_86005049de
+        Source: https://cr.bot/api/en/crypto-pay/get-balance
 
         :return: List of :class:`aiosend.types.Balance` objects.
         """

@@ -47,11 +47,9 @@ msgstr "Используйте этот метод для обновления �
 
 #: aiosend.types.balance.Balance.update:5 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_86005049de"
+"Source: https://cr.bot/api/en/crypto-pay/get-balance"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_86005049de"
+"Источник: https://cr.bot/api/en/crypto-pay/get-balance"
 
 #: ../../client/shortcuts.rst
 msgid "Return type"
@@ -75,11 +73,9 @@ msgstr "Используйте этот метод для обновления �
 
 #: aiosend.types.check.Check.update:5 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_d23dda1828"
+"Source: https://cr.bot/api/en/crypto-pay/get-checks"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_d23dda1828"
+"Источник: https://cr.bot/api/en/crypto-pay/get-checks"
 
 #: aiosend.types.exchange_rate.ExchangeRate.update:1 of
 msgid "Shortcut for method :meth:`aiosend.CryptoPay.get_exchange_rates`."
@@ -91,11 +87,9 @@ msgstr "Используйте этот метод для обновления �
 
 #: aiosend.types.exchange_rate.ExchangeRate.update:5 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_bc0e2dee1c"
+"Source: https://cr.bot/api/en/crypto-pay/get-exchange-rates"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_bc0e2dee1c"
+"Источник: https://cr.bot/api/en/crypto-pay/get-exchange-rates"
 
 #: aiosend.types.invoice.Invoice.update:1 of
 msgid "Shortcut for method :meth:`aiosend.CryptoPay.get_invoices`."
@@ -107,11 +101,9 @@ msgstr "Используйте этот метод для обновления �
 
 #: aiosend.types.invoice.Invoice.update:5 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_e4c2ccb208"
+"Source: https://cr.bot/api/en/crypto-pay/get-invoices"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_e4c2ccb208"
+"Источник: https://cr.bot/api/en/crypto-pay/get-invoices"
 
 #: ../../client/shortcuts.rst:19
 msgid "Deleting objects"
@@ -131,11 +123,9 @@ msgstr ""
 
 #: aiosend.types.check.Check.delete:6 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_b27428d56a"
+"Source: https://cr.bot/api/en/crypto-pay/delete-check"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_b27428d56a"
+"Источник: https://cr.bot/api/en/crypto-pay/delete-check"
 
 #: aiosend.types.check.Check.delete:8 aiosend.types.invoice.Invoice.delete:8 of
 msgid ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:\\`bool\\``"
@@ -155,11 +145,9 @@ msgstr ""
 
 #: aiosend.types.invoice.Invoice.delete:6 of
 msgid ""
-"Source: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_da2ea9f39c"
+"Source: https://cr.bot/api/en/crypto-pay/delete-invoice"
 msgstr ""
-"Источник: https://help.send.tg/en/articles/10279948-crypto-pay-"
-"api#h_da2ea9f39c"
+"Источник: https://cr.bot/api/en/crypto-pay/delete-invoice"
 
 #: ../../client/shortcuts.rst:25
 msgid "QR code of object"
