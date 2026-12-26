@@ -53,6 +53,9 @@ flask = ["flask"]
 litestar = ["litestar"]
 test = ["pytest", "pytest-asyncio"]
 
+[tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "function"
+
 [project.urls]
 Repository = "https://github.com/vovchic17/aiosend"
 Documentation = "https://aiosend.rtfd.io/"

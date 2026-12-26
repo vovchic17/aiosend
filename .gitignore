@@ -6,7 +6,13 @@ _build/
 *.lock
 .env
 .venv
-/tests
+/tests/*
+!/tests/test_*.py
+!/tests/conftest.py
+!/tests/methods/
+!/tests/tools/
+/tests/*/*
+!/tests/*/test_*.py
 /dist
 *.session
 *.mo
