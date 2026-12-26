@@ -25,3 +25,18 @@ Wrong net warning
 
     aiosend.exceptions.WrongNetworkError: Authorization failed.
     Token is served by the MAINNET, you are using TESTNET
+
+.. _client-token-validation:
+
+Token validation
+----------------
+
+By default, ``CryptoPay`` checks the token and network during initialization. Pass ``validate_token=False`` to skip this check.
+
+.. code-block:: python
+
+    from aiosend import CryptoPay
+
+    cp = CryptoPay("TOKEN", validate_token=False)
+
+With validation disabled, the constructor skips the API request and the ``WrongNetworkError`` check. API calls still require a valid token for the selected network.

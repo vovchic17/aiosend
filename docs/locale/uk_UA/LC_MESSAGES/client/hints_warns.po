@@ -43,3 +43,14 @@ msgstr "Попередження використання неправильно
 msgid "**aiosend** will warn you if you are using the wrong net."
 msgstr "**aiosend** попередить вас, якщо ви використовуєте неправильну мережу."
 
+#: ../../client/hints_warns.rst:29
+msgid "Token validation"
+msgstr "Перевірка токена"
+
+#: ../../client/hints_warns.rst:32
+msgid "By default, ``CryptoPay`` checks the token and network during initialization. Pass ``validate_token=False`` to skip this check."
+msgstr "За замовчуванням ``CryptoPay`` перевіряє токен і мережу під час створення клієнта. Щоб пропустити перевірку, передайте ``validate_token=False``."
+
+#: ../../client/hints_warns.rst:40
+msgid "With validation disabled, the constructor skips the API request and the ``WrongNetworkError`` check. API calls still require a valid token for the selected network."
+msgstr "Якщо перевірку вимкнено, конструктор пропускає запит до API й не викликає ``WrongNetworkError``. Для викликів API й надалі потрібен дійсний токен вибраної мережі."

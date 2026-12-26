@@ -26,10 +26,9 @@ msgstr "Клієнт"
 #: ../../client/index.rst:5
 msgid ""
 "aiosend is |python| python implementation for `Crypto Pay API "
-"<https://help.send.tg/en/articles/10279948-crypto-pay-api>`_."
+"<https://cr.bot/api/en/crypto-pay>`_."
 msgstr ""
-"aiosend це обгортка для `Crypto Pay API <https://help.send.tg/en"
-"/articles/10279948-crypto-pay-api>`_ на | python | python"
+"aiosend це обгортка для `Crypto Pay API <https://cr.bot/api/en/crypto-pay>`_ на | python | python"
 
 #: ../../client/index.rst:11
 msgid "python"
@@ -47,3 +46,22 @@ msgstr "**Методи** - офіційні Crypto Pay API методи."
 msgid "**Session** - http session implementation."
 msgstr "**Сесія** - реалізація http сесії."
 
+#: ../../client/index.rst:23
+msgid "Creating a client"
+msgstr "Створення клієнта"
+
+#: ../../client/index.rst:26
+msgid "Pass the API token first. The second argument, ``network``, defaults to ``MAINNET``. All other arguments are keyword-only."
+msgstr "Першим аргументом передайте токен API. Другий аргумент ``network`` за замовчуванням має значення ``MAINNET``. Решту аргументів передавайте лише за назвою."
+
+#: ../../client/index.rst:34
+msgid "The default session class is ``AiohttpSession``, and the default request timeout is 300 seconds."
+msgstr "За замовчуванням клієнт використовує клас сесії ``AiohttpSession`` і тайм-аут запиту 300 секунд."
+
+#: ../../client/index.rst:36
+msgid "Use ``webhook_manager`` to select a webhook manager and ``polling_config`` to configure polling. Extra keyword arguments are available to handlers."
+msgstr "Через ``webhook_manager`` задайте менеджер вебхуків, а через ``polling_config`` налаштуйте опитування. Додаткові іменовані аргументи доступні обробникам."
+
+#: ../../client/index.rst:38
+msgid "The client checks the token on startup by default. See :ref:`client-token-validation` for details on ``validate_token=False``."
+msgstr "За замовчуванням клієнт перевіряє токен під час запуску. Докладніше про ``validate_token=False`` див. у розділі :ref:`client-token-validation`."

@@ -16,6 +16,9 @@ if TYPE_CHECKING:
     from aiosend._methods import CryptoPayMethod
     from aiosend.client import Network
     from aiosend.types import App, _CryptoPayType
+    from aiosend.webhook import _APP, WebhookManager
+
+    from .session import BaseSession
 
 
 class CryptoPay(Methods, Tools, WebhookHandler, PollingManager):
@@ -24,29 +27,40 @@ class CryptoPay(Methods, Tools, WebhookHandler, PollingManager):
 
     :param token: Crypto Bot API token
     :param network: Crypto Bot API server
+    :param validate_token: Check the token on initialization (default: True)
     :param session: HTTP Session
-    :webhook_manager: Webhook manager (based on aiohttp, fastapi, flask etc.)
-    :polling_config: Configuration for invoice and check polling
-    :timeout: HTTP request timeout in seconds
-    :kwargs: Optional arguments to pass into the polling and webhook handlers
+    :param webhook_manager: Webhook manager for the selected framework
+    :param polling_config: Configuration for invoice and check polling
+    :param timeout: HTTP request timeout in seconds
+    :param kwargs: Extra arguments for polling and webhook handlers
     """
 
-    def __init__(
+    def __init__(  # noqa: PLR0913
         self,
         token: str,
         network: "Network" = MAINNET,
+        *,
+        session: "type[BaseSession]" = AiohttpSession,
+        webhook_manager: "WebhookManager[_APP] | None" = None,
+        polling_config: PollingConfig | None = None,
+        timeout: float = 300,
+        validate_token: bool = True,
         **kwargs: object,
     ) -> None:
         self._token = token
-        session = kwargs.pop("session", AiohttpSession)
-        self.session = session(network, kwargs.pop("timeout", 300))
+        self.session = session(network, timeout)
         self._kwargs = kwargs | {"cp": self}
-        WebhookHandler.__init__(self, kwargs.pop("webhook_manager", None))
+        if webhook_manager is not None:
+            self._kwargs["webhook_manager"] = webhook_manager
+        if polling_config is not None:
+            self._kwargs["polling_config"] = polling_config
+        WebhookHandler.__init__(self, webhook_manager)
         PollingManager.__init__(
             self,
-            kwargs.pop("polling_config", PollingConfig()),
+            polling_config if polling_config is not None else PollingConfig(),
         )
-        self.__auth()
+        if validate_token:
+            self.__auth()
 
     async def __call__(
         self,

@@ -97,10 +97,12 @@ class CryptoPay:
         self,
         token: _str,
         network: Network = ...,
+        *,
         session: type[BaseSession] = ...,
         webhook_manager: WebhookManager[_APP] | None = None,
         polling_config: PollingConfig | None = None,
         timeout: _float = 300,
+        validate_token: _bool = True,
         **kwargs: object,
     ) -> None: ...
     async def __call__(
