@@ -1,2 +1,2 @@
-__version__ = "3.0.8"
-__api_version__ = "1.5.2"
+__version__ = "3.0.9"
+__api_version__ = "1.6"

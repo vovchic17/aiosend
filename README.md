@@ -4,8 +4,8 @@
 </p>
 
 [![Python](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/vovchic17/static/main/src/badges/python310_314.json)](https://www.python.org/)
-[![aiosend](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/vovchic17/static/main/src/badges/aiosend308.json)](https://pypi.org/project/aiosend/)
-[![Crypto Pay API](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/vovchic17/static/main/src/badges/cryptopayapi1.5.2.json)](https://help.send.tg/en/articles/10279948-crypto-pay-api)
+[![aiosend](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/vovchic17/static/main/src/badges/aiosend309.json)](https://pypi.org/project/aiosend/)
+[![Crypto Pay API](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/vovchic17/static/main/src/badges/cryptopayapi1.6.json)](https://cr.bot/api/en/crypto-pay)
 [![Documentation Status](https://readthedocs.org/projects/aiosend/badge/?version=latest)](https://aiosend.readthedocs.io/en/latest/?badge=latest)
 [![Pydantic v2](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/pydantic/pydantic/main/docs/badge/v2.json)](https://pydantic.dev)
 [![Aiohttp](https://img.shields.io/badge/aiohttp-v3-2c5bb4?logo=aiohttp)](https://docs.aiohttp.org/en/stable/)
@@ -13,7 +13,7 @@
 [![Code linter: ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/charliermarsh/ruff)
 [![Checked with mypy](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/vovchic17/static/main/src/badges/mypy.json)](https://mypy-lang.org/)
 
-**aiosend** is a synchronous & asynchronous [Crypto Pay API](https://help.send.tg/en/articles/10279948-crypto-pay-api) client.
+**aiosend** is a synchronous & asynchronous [Crypto Pay API](https://cr.bot/api/en/crypto-pay) client.
 
 > ## [Official documentation](https://aiosend.readthedocs.io/en/latest/)
 >
