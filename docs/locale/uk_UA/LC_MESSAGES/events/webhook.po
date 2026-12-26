@@ -185,10 +185,10 @@ msgstr "Менеджер вебхуків для aiohttp."
 #: aiosend.webhook.aiohttp_manager.AiohttpManager:3 of
 msgid ""
 "Webhook manager based on `aiohttp "
-"<https://docs.aiohttp.org/en/stable/web_reference.html#aiohttp.web.Application>`_."
+"<https://docs.aiohttp.org/en/stable/web_reference.html#aiohttp.web.Application>`__."
 msgstr ""
 "Менеджер вебхуків, що базується на `aiohttp "
-"<https://docs.aiohttp.org/en/stable/web_reference.html#aiohttp.web.Application>`_."
+"<https://docs.aiohttp.org/en/stable/web_reference.html#aiohttp.web.Application>`__."
 
 #: aiosend.webhook.fastapi_manager.FastAPIManager:1 of
 msgid ""

@@ -77,7 +77,7 @@ class WebhookHandler(WebhookRouter):
         """
         Verify the received update and the integrity of the received data.
 
-        Source: https://help.send.tg/en/articles/10279948-crypto-pay-api#h_f0180ed474
+        Source: https://cr.bot/api/en/crypto-pay/webhooks#verifying-webhook-updates
 
         :param body: raw request body.
         :param headers: request headers.
